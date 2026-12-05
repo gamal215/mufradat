@@ -82,6 +82,14 @@ import { stem } from './mufradat/src/index.mjs';
 node --test test/*.test.mjs
 ```
 
+## From a CDN, without npm
+
+jsDelivr serves this repo directly, so you can use it without cloning:
+
+```js
+import { stem } from 'https://cdn.jsdelivr.net/gh/gamal215/mufradat@main/src/index.mjs';
+```
+
 ## License
 
 MIT. Copyright (c) 2026 Gamal Ayman (جمال أيمن). See `LICENSE`.
