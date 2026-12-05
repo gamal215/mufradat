@@ -43,7 +43,7 @@ tokens('الكتاب في المكتبة');  // ['كتاب', 'في', 'مكتب']
 jsDelivr يقدّم المستودع مباشرة، بلا استنساخ:
 
 ```js
-import ' https://cdn.jsdelivr.net/gh/gamal215/mufradat@main/src/index.mjs';
+import * as lib from 'https://cdn.jsdelivr.net/gh/gamal215/mufradat@main/src/index.mjs';
 ```
 
 ## الترخيص
