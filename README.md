@@ -1,5 +1,7 @@
 # Mufradat · مفردات
 
+> Part of a set of small, dependency-free Arabic tools: **[أدوات عربية](https://gamal215.github.io/arabic-tools/)**.
+
 **A light Arabic stemmer.** It strips the article, the conjunction, the preposition and the pronoun suffix from an Arabic word, so a search box can treat `الكتاب`, `كتاب`, `وبكتابها` and `كِتَابٌ` as one word. It stops before it eats the root.
 
 Zero dependencies. Node 18 or newer. 16 tests.
